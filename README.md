@@ -1,2 +1,2 @@
-<img src="./dist/stats.svg"     alt="GitHub Stats" />
-<img src="./dist/top-langs.svg" alt="Top Languages" />
+![GitHub Stats](./dist/stats.svg)
+![Top Languages](./dist/top-langs.svg)
